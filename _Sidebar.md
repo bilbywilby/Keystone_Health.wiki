@@ -25,6 +25,7 @@
 - [PA Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES)
 - [PA Health Briefing](PA-Health-Insurance-Briefing)
 - [Primary Sources](Primary-Sources)
+- [PA Contacts & Help](PA-Contacts-and-Help)
 
 **More**
 - [Troubleshooting](Troubleshooting)
