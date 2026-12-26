@@ -25,7 +25,7 @@ A calm, plain-language guide to common deadlines. **Always check your own letter
 - [ ] Use the [Phone Script](Phone-Script.md) and keep notes.
 
 ## References (APA-style hyperlinks)
-- Pennsylvania Insurance Department. (n.d.). *File a complaint / consumer help (insurance appeals & external review)*. https://www.pa.gov/agencies/insurance/consumer-helpin/appeal-a-decision (verify current PA Insurance Department appeal/external-review page).
+- Pennsylvania Insurance Department. (n.d.). *File a complaint / consumer help (insurance appeals & external review)*. https://www.pa.gov/agencies/insurance (PA Insurance Department consumer help; verify current appeal/external-review page).
 - Pennsylvania Insurance Department. (n.d.). *Consumer services / complaints & appeals*. https://www.insurance.pa.gov/Consumers/File%20a%20Complaint/Pages/default.aspx (verify current page).
 - Centers for Medicare & Medicaid Services. (n.d.). *No Surprises Act*. https://www.cms.gov/nosurprises
 - Centers for Medicare & Medicaid Services. (n.d.). *Payment disputes between providers and health plans*. https://www.cms.gov/nosurprises/help-resolve-payment-disputes/payment-disputes-between-providers-and-health-plans

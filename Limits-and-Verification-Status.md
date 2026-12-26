@@ -20,7 +20,7 @@ This page explains what Keystone Health does **and does not** prove.
 - Verify before any external action (appeal/IDR/payment).
 
 ## References (APA-style hyperlinks)
-- Pennsylvania Department of Human Services. (n.d.). *COMPASS*. https://www.pa.gov/agencies/dhs/resources/compass
+- Pennsylvania Department of Human Services. (n.d.). *COMPASS*. https://www.compass.dhs.pa.gov/
 - Centers for Medicare & Medicaid Services. (n.d.). *No Surprises Act*. https://www.cms.gov/nosurprises
 - U.S. Government Publishing Office. (n.d.). *45 C.F.R. Part 149*. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149
 

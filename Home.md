@@ -41,6 +41,7 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 ## PA coverage (EN/ES)
 - [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
 - [PA Health Insurance Briefing (2026-12-26)](PA-Health-Insurance-Briefing.md)
+- [Primary Sources (Verified Links)](Primary-Sources.md)
 
 ## More
 - [How To Use The Easy App](How-To-Use-The-App.md)

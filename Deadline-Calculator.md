@@ -29,8 +29,8 @@ python3 scripts/pa_appeal_deadlines.py \
 - Save a screenshot/printout of the result in your case folder.
 
 ## References (APA-style hyperlinks)
-- Pennsylvania Department of Human Services. (n.d.). *COMPASS / myCOMPASS PA and Medical Assistance information*. https://www.pa.gov/agencies/dhs/resources/compass
-- Pennsylvania Insurance Department. (n.d.). *Consumer help / appeal a decision*. https://www.pa.gov/agencies/insurance/consumer-help (verify current appeal/external-review page).
+- Pennsylvania Department of Human Services. (n.d.). *COMPASS / myCOMPASS PA and Medical Assistance information*. https://www.compass.dhs.pa.gov/
+- Pennsylvania Insurance Department. (n.d.). *Consumer help / appeal a decision*. https://www.pa.gov/agencies/insurance (verify current appeal/external-review page).
 - Centers for Medicare & Medicaid Services. (n.d.). *No Surprises Act*. https://www.cms.gov/nosurprises
 - U.S. Government Publishing Office. (n.d.). *45 C.F.R. Part 149*. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149
 
