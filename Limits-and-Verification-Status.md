@@ -9,7 +9,7 @@ This page explains what Keystone Health does **and does not** prove.
 - Case packet export is local/print-ready (HTML/Markdown; “Print / Save as PDF” in browser).
 
 ## Not fully verified yet (important)
-- **PA `url_digests`:** 5 are `authoritative_offline_capture` (saved HTML captures of official PA DHS/CMS pages, 2026-12-26) and 2 remain `proof_of_flow` (Pennie pages; JS-rendered shells made offline capture low-value). Replace/augment as needed.
+- **PA `url_digests`:** 8 are `authoritative_offline_capture` (saved HTML/PDF captures of official PA DHS/CMS/Medicare sources, 2026-12-26) and 2 remain `proof_of_flow` (Pennie pages; JS-rendered shells made offline capture low-value). Replace/augment as needed.
 - **PA closure calendar is reference-only/minimal** (not an official PA/DHS/CMS/PID closure calendar).
 - Deadlines/calculations are helpers — **your notice and official rules control**.
 - Outputs are educational/organizational; **not medical, legal, or billing advice**.
