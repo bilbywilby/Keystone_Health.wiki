@@ -27,6 +27,7 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - [Sample Case Walkthrough](Sample-Case-Walkthrough.md)
 - [Real-World Scenarios](Real-World-Scenarios.md)
 - [Troubleshooting](Troubleshooting.md)
+- [FAQ](FAQ.md)
 
 ## Appeals / disputes
 - [Denial Playbook](Denial-Playbook.md)

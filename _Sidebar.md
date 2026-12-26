@@ -27,5 +27,6 @@
 
 **More**
 - [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 - [Use On Phone (Termux)](Use-On-Phone-Termux)
 - [Integrity and Safety](Integrity-and-Safety)
