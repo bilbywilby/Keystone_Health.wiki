@@ -31,6 +31,8 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 ## Appeals / disputes
 - [Denial Playbook](Denial-Playbook.md)
 - [What To Gather for an Appeal](Appeal-Checklist.md)
+- [Appeal and IDR Timelines](Appeal-and-IDR-Timelines.md)
+- [Notice and Consent Checklist (OON/Surprise Billing)](Notice-and-Consent-Checklist.md)
 - [Dispute Letter Template](Dispute-Letter-Template.md)
 - [Check a Bill/Claim File](Check-a-File.md)
 
