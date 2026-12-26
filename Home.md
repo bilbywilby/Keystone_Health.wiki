@@ -46,6 +46,8 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - [How To Use The Easy App](How-To-Use-The-App.md)
 - [Use On Phone (Termux)](Use-On-Phone-Termux.md)
 - [Integrity and Safety](Integrity-and-Safety.md)
+- [Limits and Verification Status](Limits-and-Verification-Status.md)
+- [How to Update This Wiki](How-to-Update-This-Wiki.md)
 - [Project Map](Project-Map.md)
 - [CLI and Scripts](CLI-and-Scripts.md)
 
