@@ -32,3 +32,12 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - No PHI in fixtures.
 - No network in core gates/tools.
 - Not legal or medical advice — review outputs before any external action.
+
+
+## Pages
+- [For Peepaw & Meemaw (Plain English)](For-Peepaw-and-Meemaw.md)
+- [Quick Start](Quick-Start.md)
+- [Printable Report (PDF-ready)](Printable-Report.md)
+- [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
+- [Phone Script](Phone-Script.md)
+- [Troubleshooting](Troubleshooting.md)
