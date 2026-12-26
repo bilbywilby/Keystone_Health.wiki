@@ -43,6 +43,7 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - [PA Health Insurance Briefing (2026-12-26)](PA-Health-Insurance-Briefing.md)
 - [Primary Sources (Verified Links)](Primary-Sources.md)
 - [PA Contacts and Help (Official)](PA-Contacts-and-Help.md)
+- [No Surprises / Medical Bill Rights (Real Help)](No-Surprises-Bill-Rights.md)
 
 ## More
 - [How To Use The Easy App](How-To-Use-The-App.md)
