@@ -16,11 +16,14 @@ Use official sources for the most current phone numbers/hours. If something feel
 
 ## Pennie (Marketplace)
 - **Pennie:** https://www.pennie.com/
+- **Pennie contact/connect:** https://www.pennie.com/connect/
 - **Pennie what's new:** https://pennie.com/whats-new/
 
 ## Federal (Medicare / No Surprises)
+- **No Surprises Help Desk (CMS, from medical-bill-rights page):** 1-800-985-3059 (https://www.cms.gov/medical-bill-rights/help) — language support available (including Español).
 - **No Surprises Act (CMS):** https://www.cms.gov/nosurprises
 - **Report a surprise medical bill / complaint (CMS):** https://www.cms.gov/nosurprises/consumers/medical-bill-complaints
+- **Medical bill rights (CMS):** https://www.cms.gov/medical-bill-rights
 - **Medicare (official site):** https://www.medicare.gov/
 
 ## Tips before you call

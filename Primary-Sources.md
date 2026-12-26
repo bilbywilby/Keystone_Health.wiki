@@ -21,6 +21,8 @@ These are primary/official sources used by Keystone Health briefings and guides.
 
 ## Federal (Medicare / CMS / No Surprises)
 - Centers for Medicare & Medicaid Services. (n.d.). *No Surprises Act*. https://www.cms.gov/nosurprises
+- Centers for Medicare & Medicaid Services. (n.d.). *Medical bill rights (No Surprises Act)*. https://www.cms.gov/medical-bill-rights
+- Centers for Medicare & Medicaid Services. (n.d.). *Get help with a medical bill*. https://www.cms.gov/medical-bill-rights/help
 - Centers for Medicare & Medicaid Services. (n.d.). *Payment disputes between providers and health plans*. https://www.cms.gov/nosurprises/help-resolve-payment-disputes/payment-disputes-between-providers-and-health-plans
 - Centers for Medicare & Medicaid Services. (n.d.). *If you’ve received an unexpected medical bill*. https://www.cms.gov/nosurprises/consumers/medical-bill-complaints
 - Centers for Medicare & Medicaid Services. (2026). *Contract Year 2027 Medicare Advantage & Part D Final Rule (fact sheet)*. https://www.cms.gov/newsroom/fact-sheets/contract-year-2027-medicare-advantage-part-d-final-rule
