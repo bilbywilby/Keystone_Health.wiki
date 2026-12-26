@@ -30,9 +30,9 @@ It will tell you if the file is OK and explain it in plain words.
 
 ### 3) Make a printable packet (PDF-ready)
 ```sh
-sh scripts/run_case_audit.sh Health/fixtures/claim_fixtures_nsa_oon.json --out-dir /tmp/case_out
+sh scripts/start_here.sh Health/fixtures/claim_fixtures_nsa_oon.json
 ```
-Then open `/tmp/case_out/case_packet.html` and click **Print / Save as PDF**.
+It will tell you the exact file to open. Open `case_packet.html` and click **Print / Save as PDF**.
 
 ## If a bill looks wrong
 1. Save the bill and EOB.

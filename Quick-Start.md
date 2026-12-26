@@ -6,10 +6,11 @@
 
 ## Easiest path (recommended)
 ```sh
-sh scripts/peepaw_meemaw_check.sh
-sh scripts/run_case_audit.sh Health/fixtures/claim_fixtures_nsa_oon.json --out-dir /tmp/case_out
+sh scripts/start_here.sh Health/fixtures/claim_fixtures_nsa_oon.json
 ```
-Then open `/tmp/case_out/case_packet.html` and click **Print / Save as PDF**.
+It runs the check and tells you where the printable packet is. Open `case_packet.html` and click **Print / Save as PDF**.
+
+(You can also use `sh scripts/run_case_audit.sh ...` directly.)
 
 ## Check one audit JSON file
 ```sh
