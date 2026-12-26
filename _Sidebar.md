@@ -18,6 +18,7 @@
 - [Appeal Checklist](Appeal-Checklist)
 - [Appeal & IDR Timelines](Appeal-and-IDR-Timelines)
 - [Notice & Consent Checklist](Notice-and-Consent-Checklist)
+- [Deadline Calculator](Deadline-Calculator)
 - [Dispute Letter Template](Dispute-Letter-Template)
 
 **PA (EN/ES)**
