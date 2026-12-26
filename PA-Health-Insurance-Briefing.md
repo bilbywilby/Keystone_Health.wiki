@@ -100,7 +100,9 @@ To keep automated audits deterministic across annual updates, isolate codified c
 
 ---
 
-## 7. Primary Sources & Verification Ledger
+## 7. Primary Sources & Verification Ledger (APA-style hyperlinks)
+
+*Citation format note:* Agency/author. (Date/page title as published). *Title*. URL (retrieved/verified 2026-12-26). Use the official source for the controlling rule.
 
 1. PA DHS — Changes Coming to Medicaid in Pennsylvania: `https://www.pa.gov/agencies/dhs/resources/medicaid/medicaid-changes`
 2. PA DHS — Medicaid Toolkit (Work Requirements & Six-Month Renewals): `https://www.pa.gov/agencies/dhs/resources/medicaid/medicaid-toolkit`
@@ -157,3 +159,10 @@ When a household loses Pennsylvania Medicaid (MA) or CHIP coverage—including p
 > * Si perdió cobertura por no entregar su **sobre rosado de renovación**, tiene **90 días** para enviarlo a DHS y reabrir su caso en `compass.state.pa.us` o al `1-866-550-4355`.  
 > * Si ya no califica para MA/CHIP, tiene **60 días** antes o después de la fecha en que termina su cobertura para inscribirse en un plan de **Pennie** (`pennie.com` o `1-844-844-8040`).  
 > * Si cree que DHS cometió un error, apele dentro de los **30 días** a partir de la fecha del aviso. Para mantener su cobertura activa durante la apelación (*Ayuda Pagada Pendiente*), debe presentarla **antes** de la fecha efectiva de cancelación.
+
+---
+**Navigation:** [Home](Home.md) · [For Peepaw & Meemaw](For-Peepaw-and-Meemaw.md) · [Quick Start](Quick-Start.md) · [Printable Report](Printable-Report.md) · [PA Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
+
+**Safety note:** Educational use only. Not medical, legal, or billing advice. Do not paste private info (SSN/full DOB/account numbers) into public places. Verify dates/deadlines against your actual notice.
+
+**Sources / APA-style references:** See page links and the repo’s cited authorities (e.g., PA DHS, CMS, Pennie/PHIEA, IRS, eCFR, PA Code). Last reviewed: 2026-12-26.
