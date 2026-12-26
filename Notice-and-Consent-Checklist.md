@@ -6,8 +6,8 @@ Use this before signing any out-of-network waiver or “notice and consent” fo
 - [ ] **Is this emergency care?** Emergency services and emergency air ambulance have special protections; you generally should not be asked to waive balance-billing protections for emergency care.
 - [ ] **Is this an ancillary service at an in-network facility?** (e.g., anesthesiology, radiology, pathology, neonatology, assistant surgeon, hospitalist, intensivist, diagnostic services). These often have extra protections.
 - [ ] **Did you get the notice in time?**
-  - At least **72 hours** before a scheduled service, OR
-  - If scheduled within 72 hours, at least **3 hours** before the appointment/service time (confirm current rule on your notice).
+  - For services scheduled in advance, notice is generally required at least **72 hours** before service.
+  - For some same-day or short-notice scheduling situations, a shorter notice window may apply (CMS guidance has included a **3-hour** rule for certain same-day scheduling). **Verify the current CMS rule for your exact timing before relying on this.**
 - [ ] **Is the form separate and clear?** It should be separate from general intake paperwork and clearly say you can refuse and use an in-network provider/facility.
 - [ ] **Does it list the out-of-network providers and estimated costs?** Keep a copy.
 - [ ] **Do you have an in-network option?** Ask for one and write down the answer.
