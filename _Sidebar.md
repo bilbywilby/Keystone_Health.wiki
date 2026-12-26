@@ -34,4 +34,5 @@
 - [Use On Phone (Termux)](Use-On-Phone-Termux)
 - [Integrity and Safety](Integrity-and-Safety)
 - [Limits & Verification](Limits-and-Verification-Status)
+- [Power Tools](Power-Tools)
 - [Update This Wiki](How-to-Update-This-Wiki)

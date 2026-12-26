@@ -36,6 +36,7 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - [Deadline Calculator](Deadline-Calculator.md) — Estimate deadlines with the local calculator.
 - [Dispute Letter Template](Dispute-Letter-Template.md) — Fill-in dispute letter.
 - [Check a Bill/Claim File](Check-a-File.md) — Validate a claim JSON and get plain-English output.
+- [Power Tools (Wildcard)](Power-Tools.md) — Extra case helpers (bundle verify, unknowns-to-questions, index, next steps).
 
 ## PA coverage (EN/ES)
 - [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md) — Bilingual PA action steps.
