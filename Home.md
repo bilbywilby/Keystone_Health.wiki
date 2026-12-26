@@ -15,26 +15,7 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 4. Open `/tmp/case_out/case_packet.html` and click **Print / Save as PDF**.
 5. Use the phone notes/checklist before calling.
 
-## What it does
-- Validates claim/fixture JSON and explains issues in plain language
-- Runs audit checks (NSA/COB/denial/appeal/IDR workflows) with deterministic outputs
-- Produces printable case packets (HTML/Markdown, print-to-PDF in browser)
-- Includes PA public-health briefing snapshots and action steps (EN/ES)
-
-## Key docs (in the repo)
-- `README.md` — overview
-- `START_HERE.md` — first steps
-- `EXPLAINED_FOR_FAMILY.md` — plain English
-- `briefings/pa-health-public/2026-12-26.md` — PA briefing
-- `briefings/pa-health-public/ACTION_STEPS_EN_ES.md` — EN/ES next steps
-
-## Safety
-- No PHI in fixtures.
-- No network in core gates/tools.
-- Not legal or medical advice — review outputs before any external action.
-
-
-## Pages (easy)
+## Start here (easy)
 - [For Peepaw & Meemaw (Plain English)](For-Peepaw-and-Meemaw.md)
 - [Quick Start](Quick-Start.md)
 - [Quick Reference](Quick-Reference.md)
@@ -43,9 +24,26 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - [Phone Script](Phone-Script.md)
 - [Printable Report (PDF-ready)](Printable-Report.md)
 - [Make a Case Folder](Make-a-Case-Folder.md)
+- [Sample Case Walkthrough](Sample-Case-Walkthrough.md)
+- [Real-World Scenarios](Real-World-Scenarios.md)
+- [Troubleshooting](Troubleshooting.md)
+
+## Appeals / disputes
 - [Denial Playbook](Denial-Playbook.md)
 - [What To Gather for an Appeal](Appeal-Checklist.md)
 - [Dispute Letter Template](Dispute-Letter-Template.md)
 - [Check a Bill/Claim File](Check-a-File.md)
+
+## PA coverage (EN/ES)
 - [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
-- [Troubleshooting](Troubleshooting.md)
+- [PA Health Insurance Briefing (2026-12-26)](PA-Health-Insurance-Briefing.md)
+
+## More
+- [How To Use The Easy App](How-To-Use-The-App.md)
+- [Use On Phone (Termux)](Use-On-Phone-Termux.md)
+- [Integrity and Safety](Integrity-and-Safety.md)
+
+## Safety
+- No PHI in fixtures.
+- No network in core gates/tools.
+- Not legal or medical advice — review outputs before any external action.
