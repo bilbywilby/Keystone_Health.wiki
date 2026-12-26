@@ -34,10 +34,18 @@ Welcome. Keystone Health is a **simple, local, no-network** helper for understan
 - Not legal or medical advice — review outputs before any external action.
 
 
-## Pages
+## Pages (easy)
 - [For Peepaw & Meemaw (Plain English)](For-Peepaw-and-Meemaw.md)
 - [Quick Start](Quick-Start.md)
-- [Printable Report (PDF-ready)](Printable-Report.md)
-- [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
+- [Quick Reference](Quick-Reference.md)
+- [Common Bill Words](Common-Bill-Words.md)
+- [How To Read an EOB](How-To-Read-EOB.md)
 - [Phone Script](Phone-Script.md)
+- [Printable Report (PDF-ready)](Printable-Report.md)
+- [Make a Case Folder](Make-a-Case-Folder.md)
+- [Denial Playbook](Denial-Playbook.md)
+- [What To Gather for an Appeal](Appeal-Checklist.md)
+- [Dispute Letter Template](Dispute-Letter-Template.md)
+- [Check a Bill/Claim File](Check-a-File.md)
+- [PA Health Action Steps (EN/ES)](PA-Health-Action-Steps-EN-ES.md)
 - [Troubleshooting](Troubleshooting.md)
